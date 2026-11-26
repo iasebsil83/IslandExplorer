@@ -18,5 +18,8 @@ EditorBuildSettings:
     path: Assets/Samples/ExtralityLab@DSV/0.2.2/CwC-Starting-Assets/Unit 4/Scenes/Prototype 4.unity
     guid: a4b96ad7a65484fd4a83cb97540eee50
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: c348712bda248c246b8c49b3db54643f, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 55a41318632ed196e8e9a4c4741aca87, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 0ad05a6f23dcbd618b37d4baa65bac66, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: cc04cec1eb7165f128df6f7ce38a9e63, type: 2}

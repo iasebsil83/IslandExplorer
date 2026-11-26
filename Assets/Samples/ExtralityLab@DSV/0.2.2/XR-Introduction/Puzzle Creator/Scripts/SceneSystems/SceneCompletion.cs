@@ -12,13 +12,13 @@ public class SceneCompletion : MonoBehaviour
     public GameObject panel;
 
     // Called when target of level is achieved
-    public void CompleteLevel (float time)
+    public void CompleteLevel(float time)
     {
         panel.SetActive (true);
     }
 
     // UI Button
-    public void ReloadLevel ()
+    public void ReloadLevel()
     {
         screenFader.FadeOut(() => SceneManager.LoadSceneAsync (gameObject.scene.buildIndex));
     }

@@ -1,5 +1,7 @@
 {
   "dependencies": {
+    "com.unity.ai.assistant": "2.22.0-pre.1",
+    "com.unity.ai.inference": "2.6.1",
     "com.unity.cinemachine": "6.6.0",
     "com.unity.collab-proxy": "2.13.6",
     "com.unity.ide.rider": "3.1.0",
@@ -12,6 +14,7 @@
     "com.unity.ugui": "2.6.0",
     "com.unity.xr.interaction.toolkit": "3.6.1",
     "com.unity.xr.management": "4.7.0",
+    "com.unity.xr.openxr": "1.18.0",
     "se.su.dsv.extralitylab.unity": "https://gitea.dsv.su.se/ExtralityLab/se.su.dsv.extralitylab.unity.git",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.adaptiveperformance": "1.0.0",
